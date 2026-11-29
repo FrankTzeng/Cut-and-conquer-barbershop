@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: cut-conquer-barbershop
+    env: static
+    buildCommand: bash build.sh
+    staticPublishPath: public
